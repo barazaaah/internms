@@ -1,0 +1,170 @@
+body {
+  font-family:'Times New Roman', Times, serif;
+  margin: 0;
+  color: #333;
+  
+}
+
+.container {
+  max-width: 1100px;
+  margin: 30px auto;
+  background:#fff;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, .08);
+}
+
+h1, h2, h3 {
+  margin: 0 0 16px;
+  color: darkblue;
+  text-align: center;
+}
+
+
+.login-container,.home-container {
+  width: 480px;
+  max-width: 90%;
+  margin: 80px auto;
+  background: white;
+  padding: 22px;
+  border-radius: 12px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, .12);
+  text-align: center;
+}
+
+form {
+  max-width: 520px;
+  margin: 16px auto;
+  background: #eef3f8;
+  padding: 18px;
+  border-radius: 10px;
+}
+
+label {
+  display: block;
+  margin: 8px 0 6px;
+  font-weight: 600;
+}
+
+input,select,textarea {
+  width: 90%;
+  padding: 11px;
+  border: 1px solid #cad4e1;
+  border-radius: 10px;
+  outline: none;
+}
+
+input:focus,select:focus,textarea:focus {
+  border-color: #2d77ff;
+}
+
+button, .btn {
+  background: blueviolet;
+  color: #fff;
+  border: none;
+  padding: 16px 17px;
+  border-radius: 16px;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+}
+
+button:hover,.btn:hover {
+  background: blueviolet;
+}
+
+.error {
+  color: #b00020;
+  margin: 8px 0;
+  text-align: center;
+}
+
+.ok {
+  color: #0a7a28;
+  margin: 8px 0;
+  text-align: center;
+}
+
+.navbar {
+  background: bisque;
+  color: black;
+  padding: 20px 21px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar a {
+  color: black;
+  text-decoration: none;
+  margin-left: 12px;
+}
+
+.navbar a:hover {
+  color: white;
+}
+
+.table-wrap {
+  overflow-x: auto;
+}
+
+table {
+  width: 90%;
+  border-collapse: collapse;
+  margin-top: 16px;
+  border-radius: 10px;
+  overflow: hidden;
+  height: 250px;
+}
+
+
+th,td {
+  padding: 14px 14px;
+  border: 3px groove white;
+  text-align: center;
+}
+
+th {
+  background: black;
+  color: palevioletred;
+}
+
+tr{
+  color:deeppink;
+}
+
+
+/* ---------------- Cards ---------------- */
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.card {
+  flex: 1 1 240px;
+  background: #fff;
+  border: 1px solid #e6eaf0;
+  border-radius: 12px;
+  padding: 16px;
+  text-align: center;
+}
+
+
+/* ---------------- Misc ---------------- */
+nav a {
+  margin: 0 8px;
+}
+
+.footer {
+  text-align: center;
+  color: #667;
+  margin-top: 16px;
+  font-size: .9rem;
+}
+
+img {
+  display: block;
+  margin: auto;
+  width: 100%;
+}
